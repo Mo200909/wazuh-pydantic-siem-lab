@@ -1,0 +1,142 @@
+[
+  {
+    "alert_id": "synthetic-001",
+    "verdict": "benign",
+    "severity": "low",
+    "attack_technique": "none",
+    "reason": "Repeated successful logins and a sudo event without any failed attempts in between are typically benign."
+  },
+  {
+    "alert_id": "synthetic-002",
+    "verdict": "benign",
+    "severity": "low",
+    "attack_technique": "none",
+    "reason": "Repeated failed login followed by a successful one is a normal login attempt."
+  },
+  {
+    "alert_id": "synthetic-003",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Failed SSH login followed by a successful login from the same IP address, indicating a brute-force attack."
+  },
+  {
+    "alert_id": "synthetic-004",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1078",
+    "reason": "Successful sudo command to root after a pattern of failed login attempts."
+  },
+  {
+    "alert_id": "synthetic-005",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Multiple failed login attempts followed by a successful login, suggesting a brute force attack attempt. The initial failed login for user 'admin' was part of a series of failed attempts, and a successful login occurred shortly after."
+  },
+  {
+    "alert_id": "synthetic-006",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Repeated failed login attempts followed by a successful login suggest a brute-force attack."
+  },
+  {
+    "alert_id": "synthetic-007",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "The failed login attempts followed by a successful login from the same IP address indicate a brute-force attack. The successful login after multiple failed attempts with different usernames suggests that the attacker was able to guess the correct credentials."
+  },
+  {
+    "alert_id": "synthetic-008",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Multiple failed login attempts followed by a successful login, indicating a brute-force attack, and subsequent privilege escalation."
+  },
+  {
+    "alert_id": "synthetic-009",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Multiple failed login attempts followed by a successful login and privilege escalation, indicative of a brute force attack."
+  },
+  {
+    "alert_id": "synthetic-010",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Multiple failed login attempts followed by a successful login, indicating a brute-force attack."
+  },
+  {
+    "alert_id": "synthetic-011",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Multiple failed login attempts followed by a successful login and privilege escalation."
+  },
+  {
+    "alert_id": "synthetic-012",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Multiple failed login attempts followed by a successful login and a sudo command indicate a brute-force attack."
+  },
+  {
+    "alert_id": "synthetic-013",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110",
+    "reason": "Repeated failed login attempts for non-existent users, followed by a successful login, suggests a brute-force attack."
+  },
+  {
+    "alert_id": "synthetic-014",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Repeated failed login attempts and successful privilege escalation by labuser."
+  },
+  {
+    "alert_id": "synthetic-015",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1110.001",
+    "reason": "Repeated failed login attempts followed by a successful login, and privilege escalation to root level indicate a brute-force attack."
+  },
+  {
+    "alert_id": "synthetic-016",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1548.003",
+    "reason": "Repeated failed login attempts followed by a successful SSH login and sudo command, indicative of a brute-force attack."
+  },
+  {
+    "alert_id": "synthetic-017",
+    "verdict": "malicious",
+    "severity": "medium",
+    "attack_technique": "T1110.001",
+    "reason": "Repeated failed login attempts followed by a successful login from a known admin IP, indicating a potential brute-force attack."
+  },
+  {
+    "alert_id": "synthetic-018",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1078.001",
+    "reason": "Multiple failed authentication attempts followed by a successful authentication, and a subsequent privilege escalation to ROOT."
+  },
+  {
+    "alert_id": "synthetic-019",
+    "verdict": "malicious",
+    "severity": "high",
+    "attack_technique": "T1548.003",
+    "reason": "Repeated failed login attempts followed by a successful sudo to root, indicative of a brute-force attack leading to privilege escalation."
+  },
+  {
+    "alert_id": "synthetic-020",
+    "verdict": "benign",
+    "severity": "low",
+    "attack_technique": "none",
+    "reason": "Isolated failed SSH login followed by a successful one from the same user and IP, with no repeated failed attempts or brute-force sequence."
+  }
+]

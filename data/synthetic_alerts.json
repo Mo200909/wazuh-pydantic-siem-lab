@@ -1,0 +1,764 @@
+[
+  {
+    "id": "synthetic-001",
+    "timestamp": "2026-12-20T14:00:00+00:00",
+    "rule": {
+      "id": "5501",
+      "level": 3,
+      "description": "PAM: Login session opened.",
+      "groups": [
+        "pam",
+        "syslog",
+        "authentication_success"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.1",
+      "srcuser": "mo"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:00:00 Target sshd[2824]: pam_unix(sshd:session): session opened for user mo(uid=1000) by (uid=0)"
+  },
+  {
+    "id": "synthetic-002",
+    "timestamp": "2026-12-20T14:00:06+00:00",
+    "rule": {
+      "id": "5715",
+      "level": 3,
+      "description": "sshd: authentication success.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_success"
+      ],
+      "mitre": {
+        "id": [
+          "T1078"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Persistence",
+          "Privilege Escalation",
+          "Initial Access"
+        ],
+        "technique": [
+          "Valid Accounts"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.1",
+      "srcuser": "mo"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:00:06 Target sshd[3286]: Accepted password for mo from 192.168.56.1 port 59349 ssh2"
+  },
+  {
+    "id": "synthetic-003",
+    "timestamp": "2026-12-20T14:03:00+00:00",
+    "rule": {
+      "id": "5716",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.1",
+      "srcuser": "mo"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:03:00 Target sshd[7912]: Failed password for mo from 192.168.56.1 port 40976 ssh2"
+  },
+  {
+    "id": "synthetic-004",
+    "timestamp": "2026-12-20T14:03:12+00:00",
+    "rule": {
+      "id": "5715",
+      "level": 3,
+      "description": "sshd: authentication success.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_success"
+      ],
+      "mitre": {
+        "id": [
+          "T1078"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Persistence",
+          "Privilege Escalation",
+          "Initial Access"
+        ],
+        "technique": [
+          "Valid Accounts"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.1",
+      "srcuser": "mo"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:03:12 Target sshd[4811]: Accepted password for mo from 192.168.56.1 port 58390 ssh2"
+  },
+  {
+    "id": "synthetic-005",
+    "timestamp": "2026-12-20T14:10:00+00:00",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed",
+        "invalid_login"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "admin"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:00 Target sshd[4257]: Invalid user admin from 192.168.56.10 port 57856"
+  },
+  {
+    "id": "synthetic-006",
+    "timestamp": "2026-12-20T14:10:06+00:00",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed",
+        "invalid_login"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "test"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:06 Target sshd[5557]: Invalid user test from 192.168.56.10 port 40212"
+  },
+  {
+    "id": "synthetic-007",
+    "timestamp": "2026-12-20T14:10:12+00:00",
+    "rule": {
+      "id": "5710",
+      "level": 5,
+      "description": "sshd: Attempt to login using a non-existent user",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed",
+        "invalid_login"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "oracle"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:12 Target sshd[5552]: Invalid user oracle from 192.168.56.10 port 45094"
+  },
+  {
+    "id": "synthetic-008",
+    "timestamp": "2026-12-20T14:10:18+00:00",
+    "rule": {
+      "id": "5716",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:18 Target sshd[2519]: Failed password for labuser from 192.168.56.10 port 43169 ssh2"
+  },
+  {
+    "id": "synthetic-009",
+    "timestamp": "2026-12-20T14:10:24+00:00",
+    "rule": {
+      "id": "5716",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:24 Target sshd[5333]: Failed password for labuser from 192.168.56.10 port 55054 ssh2"
+  },
+  {
+    "id": "synthetic-010",
+    "timestamp": "2026-12-20T14:10:30+00:00",
+    "rule": {
+      "id": "5716",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:30 Target sshd[7201]: Failed password for labuser from 192.168.56.10 port 58089 ssh2"
+  },
+  {
+    "id": "synthetic-011",
+    "timestamp": "2026-12-20T14:10:36+00:00",
+    "rule": {
+      "id": "5716",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:36 Target sshd[4150]: Failed password for labuser from 192.168.56.10 port 41501 ssh2"
+  },
+  {
+    "id": "synthetic-012",
+    "timestamp": "2026-12-20T14:10:42+00:00",
+    "rule": {
+      "id": "5716",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:42 Target sshd[2307]: Failed password for labuser from 192.168.56.10 port 43309 ssh2"
+  },
+  {
+    "id": "synthetic-013",
+    "timestamp": "2026-12-20T14:10:48+00:00",
+    "rule": {
+      "id": "5763",
+      "level": 10,
+      "description": "sshd: brute force trying to get access to the system. Authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failures"
+      ],
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:10:48 Target sshd[8428]: Failed password for labuser from 192.168.56.10 port 52130 ssh2"
+  },
+  {
+    "id": "synthetic-014",
+    "timestamp": "2026-12-20T14:11:30+00:00",
+    "rule": {
+      "id": "5715",
+      "level": 3,
+      "description": "sshd: authentication success.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_success"
+      ],
+      "mitre": {
+        "id": [
+          "T1078"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Persistence",
+          "Privilege Escalation",
+          "Initial Access"
+        ],
+        "technique": [
+          "Valid Accounts"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:11:30 Target sshd[4432]: Accepted password for labuser from 192.168.56.10 port 45607 ssh2"
+  },
+  {
+    "id": "synthetic-015",
+    "timestamp": "2026-12-20T14:11:36+00:00",
+    "rule": {
+      "id": "5501",
+      "level": 3,
+      "description": "PAM: Login session opened.",
+      "groups": [
+        "pam",
+        "syslog",
+        "authentication_success"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.10",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:11:36 Target sshd[9751]: pam_unix(sshd:session): session opened for user labuser(uid=1000) by (uid=0)"
+  },
+  {
+    "id": "synthetic-016",
+    "timestamp": "2026-12-20T14:12:00+00:00",
+    "rule": {
+      "id": "5402",
+      "level": 3,
+      "description": "Successful sudo to ROOT executed.",
+      "groups": [
+        "syslog",
+        "sudo"
+      ],
+      "mitre": {
+        "id": [
+          "T1548.003"
+        ],
+        "tactic": [
+          "Privilege Escalation",
+          "Defense Evasion"
+        ],
+        "technique": [
+          "Sudo and Sudo Caching"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "dstuser": "root",
+      "srcuser": "labuser"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:12:00 Target sudo: labuser : TTY=pts/0 ; PWD=/home/labuser ; USER=root ; COMMAND=/bin/bash"
+  },
+  {
+    "id": "synthetic-017",
+    "timestamp": "2026-12-20T14:20:00+00:00",
+    "rule": {
+      "id": "5501",
+      "level": 3,
+      "description": "PAM: Login session opened.",
+      "groups": [
+        "pam",
+        "syslog",
+        "authentication_success"
+      ]
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.1",
+      "srcuser": "mo"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:20:00 Target sshd[4752]: pam_unix(sshd:session): session opened for user mo(uid=1000) by (uid=0)"
+  },
+  {
+    "id": "synthetic-018",
+    "timestamp": "2026-12-20T14:20:06+00:00",
+    "rule": {
+      "id": "5715",
+      "level": 3,
+      "description": "sshd: authentication success.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_success"
+      ],
+      "mitre": {
+        "id": [
+          "T1078"
+        ],
+        "tactic": [
+          "Defense Evasion",
+          "Persistence",
+          "Privilege Escalation",
+          "Initial Access"
+        ],
+        "technique": [
+          "Valid Accounts"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.1",
+      "srcuser": "mo"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:20:06 Target sshd[2084]: Accepted password for mo from 192.168.56.1 port 46967 ssh2"
+  },
+  {
+    "id": "synthetic-019",
+    "timestamp": "2026-12-20T14:21:00+00:00",
+    "rule": {
+      "id": "5402",
+      "level": 3,
+      "description": "Successful sudo to ROOT executed.",
+      "groups": [
+        "syslog",
+        "sudo"
+      ],
+      "mitre": {
+        "id": [
+          "T1548.003"
+        ],
+        "tactic": [
+          "Privilege Escalation",
+          "Defense Evasion"
+        ],
+        "technique": [
+          "Sudo and Sudo Caching"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "dstuser": "root",
+      "srcuser": "mo"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:21:00 Target sudo: mo : TTY=pts/0 ; PWD=/home/mo ; USER=root ; COMMAND=/bin/bash"
+  },
+  {
+    "id": "synthetic-020",
+    "timestamp": "2026-12-20T14:30:00+00:00",
+    "rule": {
+      "id": "5716",
+      "level": 5,
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "mitre": {
+        "id": [
+          "T1110.001"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Password Guessing"
+        ]
+      }
+    },
+    "agent": {
+      "id": "001",
+      "name": "Target",
+      "ip": "192.168.56.20"
+    },
+    "manager": {
+      "name": "wazuh-server"
+    },
+    "data": {
+      "srcip": "192.168.56.1",
+      "srcuser": "mo"
+    },
+    "location": "/var/log/auth.log",
+    "full_log": "Dec 20 14:30:00 Target sshd[3287]: Failed password for mo from 192.168.56.1 port 58394 ssh2"
+  }
+]

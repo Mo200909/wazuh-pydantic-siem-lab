@@ -1,0 +1,102 @@
+[
+  {
+    "id": "synthetic-001",
+    "rule_id": "5501",
+    "label": "benign"
+  },
+  {
+    "id": "synthetic-002",
+    "rule_id": "5715",
+    "label": "benign"
+  },
+  {
+    "id": "synthetic-003",
+    "rule_id": "5716",
+    "label": "benign"
+  },
+  {
+    "id": "synthetic-004",
+    "rule_id": "5715",
+    "label": "benign"
+  },
+  {
+    "id": "synthetic-005",
+    "rule_id": "5710",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-006",
+    "rule_id": "5710",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-007",
+    "rule_id": "5710",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-008",
+    "rule_id": "5716",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-009",
+    "rule_id": "5716",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-010",
+    "rule_id": "5716",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-011",
+    "rule_id": "5716",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-012",
+    "rule_id": "5716",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-013",
+    "rule_id": "5763",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-014",
+    "rule_id": "5715",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-015",
+    "rule_id": "5501",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-016",
+    "rule_id": "5402",
+    "label": "malicious"
+  },
+  {
+    "id": "synthetic-017",
+    "rule_id": "5501",
+    "label": "benign"
+  },
+  {
+    "id": "synthetic-018",
+    "rule_id": "5715",
+    "label": "benign"
+  },
+  {
+    "id": "synthetic-019",
+    "rule_id": "5402",
+    "label": "benign"
+  },
+  {
+    "id": "synthetic-020",
+    "rule_id": "5716",
+    "label": "benign"
+  }
+]
