@@ -1,0 +1,1 @@
+# wazuh-pydantic-siem-lab
