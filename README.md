@@ -45,7 +45,7 @@ synthetic_alerts.json ──> Pydantic AI agent ──tools──> alert lookups
 
 Reproduce it: `python score_runs.py`
 
-![Agent triaging all 20 alerts (run 3c, qwen2.5:7b)](screenshots/agent_run.png)
+![Agent triaging all 20 alerts (run 3c, qwen2.5:7b)](https://github.com/Mo200909/wazuh-pydantic-siem-lab/blob/main/Project_triage.png)
 
 ### What I found
 
