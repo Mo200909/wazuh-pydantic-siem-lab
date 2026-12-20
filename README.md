@@ -63,7 +63,7 @@ Project Triage in Process:
 
 ## Limitations
 
-- **Synthetic data.** Wazuh-shaped JSON, not produced by the Wazuh engine.
+- **Synthetic data.** Wazuh-shaped JSON, not produced by the Wazuh engine. Rule IDs, levels and descriptions match the Wazuh v4.14.10 ruleset; ATT&CK mappings are simplified (details in `generate_alerts.py`).
 - **Tiny dataset.** 20 alerts, one scenario. Not a benchmark.
 - **Tuned once on the test set.** Run 2's prompt change came after seeing run 1's errors. The prompt was frozen after that.
 - **Not fully repeatable.** Temperature 0 on Ollama still varied by 1 alert.
