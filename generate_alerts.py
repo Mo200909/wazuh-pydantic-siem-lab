@@ -15,7 +15,9 @@ ATTACKER_IP = "192.168.56.10"   # Kali
 ADMIN_IP = "192.168.56.1"       # Windows host
 START = datetime(2026, 12, 20, 14, 0, 0, tzinfo=timezone.utc)
 
-# --- Rule catalog: Wazuh sshd/sudo/PAM rule IDs and ATT&CK mappings [Likely — verify against your Wazuh ruleset] ---
+# --- Rule catalog: IDs, levels and descriptions match the Wazuh v4.14.10 ruleset (checked Dec 20, 2026).
+#     ATT&CK mappings are simplified: Wazuh also maps 5710 to T1021.004, 5716 to T1110 (not .001),
+#     5715 to T1021, and 5501 to T1078. Left as-is so the scored runs in data/ stay reproducible. ---
 RULES = {
     "5710": {"level": 5, "description": "sshd: Attempt to login using a non-existent user",
              "groups": ["syslog", "sshd", "authentication_failed", "invalid_login"],
