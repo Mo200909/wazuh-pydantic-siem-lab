@@ -1,7 +1,7 @@
-# triage_agent.py — Day 2: Pydantic AI agent triages each synthetic alert using tools, local LLM via Ollama.
+# triage-agent.py — Day 2: Pydantic AI agent triages each synthetic alert using tools, local LLM via Ollama.
 # Reads data/synthetic_alerts.json for now; the tools are the only part that changes when we switch to the live Wazuh API.
-# Usage: python triage_agent.py            (default model qwen2.5:7b)
-#        python triage_agent.py qwen3:8b
+# Usage: python triage-agent.py            (default model qwen2.5:7b)
+#        python triage-agent.py qwen3:8b
 
 import json
 import sys
@@ -11,11 +11,8 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-# --- Imports: Pydantic AI 1.x name first, older name as fallback ---
-try:
-    from pydantic_ai.models.openai import OpenAIChatModel as ChatModel
-except ImportError:
-    from pydantic_ai.models.openai import OpenAIModel as ChatModel
+# --- Imports: Pydantic AI 2.x (pinned 2.82.0); OpenAIModel was removed in V2, so no fallback ---
+from pydantic_ai.models.openai import OpenAIChatModel as ChatModel
 from pydantic_ai import Agent
 from pydantic_ai.providers.openai import OpenAIProvider
 
