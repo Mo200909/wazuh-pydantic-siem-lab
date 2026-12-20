@@ -71,6 +71,12 @@ Project Triage in Process:
 
 ---
 
+## Build note
+
+AI wrote the code (`generate_alerts.py`, `triage-agent.py`, `score_runs.py`, `tool_call_test.py`) from my spec. I ran it, tested it, and scored all 5 runs myself.
+
+---
+
 ## Run it
 
 ```powershell
